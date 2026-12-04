@@ -82,7 +82,7 @@ const MESSAGES = {
     "Tomorrow is another chance to try again. You don't need to prepare for all of it tonight.",
     "Drink a little water if you need to, get comfy, and give yourself permission to do absolutely nothing for a while.",
     "I hope you know that you can have quiet days with me too. We don't always need to fill every silence.",
-    "Okay, last note. Sige, amping ka. Sweet dreams, Babiiii. ♡"
+    "Sige, amping ka. I hope you have the sweetest dreams, Babiiii. ♡"
   ],
 
   needLaugh: [
@@ -110,7 +110,7 @@ const MESSAGES = {
     "Just checking if you're still cute. I have conducted the research. Results: yes. Very yes.",
     "Do not panic, but I think your smile has been reported for being distracting. HAHAHAHA.",
     "If your day is boring, just remember somewhere out there I'm probably doing something silly and thinking of you.",
-    "Congratulations! You have reached the end of this note. Your reward is one virtual hug and my terrible jokes. ♡"
+    "Congratulations! You've unlocked one virtual hug and another one of my terrible jokes. HAHAHAHA. ♡"
   ],
 
   reminder: [
