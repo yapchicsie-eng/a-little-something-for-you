@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Something for You ♡</title>
+  <meta name="description" content="A little something I made just for you.">
+  <meta name="theme-color" content="#F9DCE5">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <noscript>
+    <style>.intro { display: none !important; } body.is-locked { overflow: auto !important; }</style>
+  </noscript>
+</head>
+<body class="is-locked">
+
+  <section class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="floaties" data-count="16" aria-hidden="true"></div>
+
+    <div class="intro__content">
+      <h1 class="intro__title" id="intro-title">Hey, Babiiii! <span class="heart-mark" aria-hidden="true">♡</span></h1>
+      <p class="intro__subtitle">I made a little something for you.</p>
+
+      <div class="envelope-wrap">
+        <span class="sparkle sparkle--1" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle--2" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle--3" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle--4" aria-hidden="true">✧</span>
+
+        <button class="envelope" id="envelope" type="button" aria-label="Open your letter">
+          <span class="envelope__back"></span>
+          <span class="envelope__letter" aria-hidden="true">
+            <span class="envelope__letter-to">for Babi</span>
+            <span class="envelope__letter-heart">♡</span>
+          </span>
+          <span class="envelope__pocket"></span>
+          <span class="envelope__flap"></span>
+          <span class="envelope__seal" aria-hidden="true">
+            <svg viewBox="0 0 32 29" xmlns="http://www.w3.org/2000/svg">
+              <path class="seal-outer" d="M16 28.5C6 21 0 15 0 8.5 0 3.8 3.7 0 8.4 0c3.2 0 6 1.8 7.6 4.5C17.6 1.8 20.4 0 23.6 0 28.3 0 32 3.8 32 8.5 32 15 26 21 16 28.5Z"/>
+              <path class="seal-inner" transform="translate(9 7.5) scale(0.44)" d="M16 28.5C6 21 0 15 0 8.5 0 3.8 3.7 0 8.4 0c3.2 0 6 1.8 7.6 4.5C17.6 1.8 20.4 0 23.6 0 28.3 0 32 3.8 32 8.5 32 15 26 21 16 28.5Z"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <button class="btn btn--primary" id="open-letter-btn" type="button">Open your letter <span aria-hidden="true">♡</span></button>
+      <p class="intro__hint">(or just tap the envelope)</p>
+    </div>
+  </section>
+
+  <div class="page" id="page">
+    <main>
+
+      <section class="section section--blush" id="letter" aria-labelledby="letter-title">
+        <div class="container">
+          <h2 class="section-title" id="letter-title" tabindex="-1">A Letter for You <span class="heart-mark" aria-hidden="true">♡</span></h2>
+
+          <article class="letter">
+            <span class="letter__tape" aria-hidden="true"></span>
+            <span class="letter__flower" aria-hidden="true">✿</span>
+
+            <p class="letter__greeting">Hi, Babiiii! ♡</p>
+
+            <p>Okay, so I honestly don't know how to make this sound nice without getting a little awkward HAHAHAHA. But I wanted to make something for you, and I thought this would be a cute way to do it.</p>
+
+            <p>I know it's just a website, but I actually put a lot of time into making this. I kept changing things, fixing stuff, and probably overthinking the smallest details. HAHAHAHA. I just wanted it to be something you'd enjoy opening.</p>
+
+            <p>I really like spending time with you, even when we're just talking about random things or doing absolutely nothing. Somehow, those little moments have become things I look forward to.</p>
+
+            <p>I don't know what else to say without making this too long, but I'm happy I got to meet you. I'm glad we're getting to know each other, and I hope we get to make more memories together.</p>
+
+            <p>Anyway, I hope this little surprise makes you smile whenever you visit it.</p>
+            
+            <p class="letter__signoff">Sige, amping ka. HAHAHAHA ♡</p>
+
+            <button class="secret-flower" id="secret-flower" type="button" aria-label="A tiny flower. Tap it?">✿</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--cream" id="open-when" aria-labelledby="open-when-title">
+        <div class="container">
+          <h2 class="section-title reveal" id="open-when-title">Open When You Need a Smile <span class="heart-mark" aria-hidden="true">♡</span></h2>
+          <p class="section-subtitle reveal">Pick one whenever you need a little something from me.</p>
+
+          <div class="ow-grid reveal" role="group" aria-label="Pick a note">
+            <button class="ow-card" type="button" data-category="badDay" aria-pressed="false" aria-controls="message-box">
+              <span class="ow-card__icon" aria-hidden="true">☁</span>
+              <span class="ow-card__small">open when</span>
+              <span class="ow-card__label">you've had a bad day</span>
+            </button>
+
+            <button class="ow-card" type="button" data-category="missMe" aria-pressed="false" aria-controls="message-box">
+              <span class="ow-card__icon" aria-hidden="true">♡</span>
+              <span class="ow-card__small">open when</span>
+              <span class="ow-card__label">you miss me</span>
+            </button>
+
+            <button class="ow-card" type="button" data-category="cantSleep" aria-pressed="false" aria-controls="message-box">
+              <span class="ow-card__icon" aria-hidden="true">☾</span>
+              <span class="ow-card__small">open when</span>
+              <span class="ow-card__label">you can't sleep</span>
+            </button>
+
+            <button class="ow-card" type="button" data-category="needLaugh" aria-pressed="false" aria-controls="message-box">
+              <span class="ow-card__icon" aria-hidden="true">☺</span>
+              <span class="ow-card__small">open when</span>
+              <span class="ow-card__label">you need a laugh</span>
+            </button>
+
+            <button class="ow-card" type="button" data-category="reminder" aria-pressed="false" aria-controls="message-box">
+              <span class="ow-card__icon" aria-hidden="true">✦</span>
+              <span class="ow-card__small">open when</span>
+              <span class="ow-card__label">you need a little reminder</span>
+            </button>
+          </div>
+
+          <div class="message-box reveal" id="message-box">
+            <p class="message-box__category" id="message-category">pick an envelope above ♡</p>
+            <p class="message-box__text" id="message-text">Each little envelope has a bunch of notes inside, and they won't repeat until you've read every single one. Go on, pick one.</p>
+            <p class="sr-only" id="message-live" aria-live="polite"></p>
+            <div class="message-box__footer">
+              <span class="message-box__count" id="message-count"></span>
+              <button class="btn btn--small" id="another-btn" type="button" hidden>Another one? <span aria-hidden="true">♡</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--blush" id="moments" aria-labelledby="moments-title">
+        <div class="container">
+          <h2 class="section-title reveal" id="moments-title">Little Moments <span class="heart-mark" aria-hidden="true">♡</span></h2>
+          <p class="section-subtitle reveal">A few of my favorite little moments.</p>
+
+          <div class="scrapbook reveal">
+
+            <figure class="polaroid">
+              <button class="polaroid__photo" type="button">
+                <img src="images/photo1.jpg" alt="A little moment of us" data-placeholder="photo 1" loading="lazy">
+              </button>
+              <figcaption class="polaroid__caption">where it all started ♡</figcaption>
+            </figure>
+
+            <figure class="polaroid">
+              <button class="polaroid__photo" type="button">
+                <img src="images/photo2.jpg" alt="A little moment of us" data-placeholder="photo 2" loading="lazy">
+              </button>
+              <figcaption class="polaroid__caption">you, being cute (as usual)</figcaption>
+            </figure>
+
+            <figure class="polaroid">
+              <button class="polaroid__photo" type="button">
+                <img src="images/photo3.jpg" alt="A little moment of us" data-placeholder="photo 3" loading="lazy">
+              </button>
+              <figcaption class="polaroid__caption">good food, better company</figcaption>
+            </figure>
+
+          </div>
+        </div>
+      </section>
+
+      
+<section class="section section--cream" id="song" aria-labelledby="song-title">
+  <div class="container">
+    <h2 class="section-title reveal" id="song-title">
+      A Little Song for You <span class="heart-mark" aria-hidden="true">♡</span>
+    </h2>
+
+    <p class="section-subtitle reveal">
+      One of your favorites, because I know you love this one. ♡
+    </p>
+
+    <article class="song-card reveal">
+      <div class="song-card__art-wrap">
+        <div class="vinyl" aria-hidden="true">
+          <div class="vinyl__disc"></div>
+        </div>
+
+        <img
+          class="song-card__art"
+          src="images/beabadoobee-art.jpg"
+          alt="Album artwork for If You Want To by beabadoobee"
+          data-placeholder="your favorite song"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="song-card__info">
+        <p class="song-card__label">
+          <span class="eq" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          a little song for you
+        </p>
+
+        <h3 class="song-card__title">If You Want To</h3>
+        <p class="song-card__artist">beabadoobee</p>
+
+        <div class="song-progress" aria-hidden="true">
+          <span class="song-progress__fill"></span>
+        </div>
+
+        <p class="song-card__caption">
+          I know you really love this song, so I wanted to put it here for you.
+          ♡
+
+          I hope whenever you play it, it gives you a little reason to smile.
+          And maybe, just maybe, you'll remember this little website and the
+          person who made it for you. HAHAHAHA.
+        </p>
+
+        <a
+          class="btn btn--primary"
+          href="https://open.spotify.com/search/If%20You%20Want%20To%20beabadoobee"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Listen on Spotify <span aria-hidden="true">♫</span>
+          <span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+    </article>
+
+    <details class="song-extra reveal">
+      <summary class="btn btn--ghost">
+        P.S. One more song... ♡
+      </summary>
+
+      <article class="song-card">
+        <div class="song-card__art-wrap">
+          <div class="vinyl" aria-hidden="true">
+            <div class="vinyl__disc"></div>
+          </div>
+
+          <img
+            class="song-card__art"
+            src="images/album-art.jpg"
+            alt="Album artwork for Statue by Lil Eddie"
+            data-placeholder="one more song"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="song-card__info">
+          <p class="song-card__label">
+            <span class="eq" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </span>
+            this one's from me
+          </p>
+
+          <h3 class="song-card__title">Statue</h3>
+          <p class="song-card__artist">Lil Eddie</p>
+
+          <div class="song-progress" aria-hidden="true">
+            <span class="song-progress__fill"></span>
+          </div>
+
+          <p class="song-card__caption">
+            Okay, this one's a little different. This song always makes me
+            think of you.
+
+            Every time it plays, I remember our random conversations and
+            catch myself smiling like a weirdo. I guess I just wanted you
+            to have a song that reminds you of how I see you, too.
+
+            So yeah, this one's from me. ♡
+          </p>
+
+          <a
+            class="btn btn--primary"
+            href="https://open.spotify.com/search/Statue%20Lil%20Eddie"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Listen on Spotify <span aria-hidden="true">♫</span>
+            <span class="sr-only">(opens in a new tab)</span>
+          </a>
+        </div>
+      </article>
+    </details>
+
+  </div>
+</section>
+
+
+      <section class="closing" id="closing" aria-labelledby="closing-title">
+        <div class="floaties" data-count="14" aria-hidden="true"></div>
+        <div class="closing__content reveal">
+          <h2 class="closing__title" id="closing-title">That's all for now, Babiiii. <span class="heart-mark" aria-hidden="true">♡</span></h2>
+          <p class="closing__text">I'm really glad I got to meet you. Here's to more random conversations, laughs, and little adventures.</p>
+          <p class="closing__signoff">Sige, amping ka always. ♡</p>
+          <button class="btn btn--ghost" id="read-again-btn" type="button">Read it again? <span aria-hidden="true">↺</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>made with <span aria-hidden="true">♡</span><span class="sr-only">love</span> (and way too much CSS), just for you</p>
+      <p class="footer__hint">psst… there's a tiny secret hidden somewhere on this page <span aria-hidden="true">✿</span></p>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox__backdrop" data-close></div>
+    <div class="lightbox__frame">
+      <button class="lightbox__close" type="button" data-close aria-label="Close photo">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" id="lightbox-prev" aria-label="Previous photo">‹</button>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+      <button class="lightbox__nav lightbox__nav--next" type="button" id="lightbox-next" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <div class="surprise" id="surprise" role="dialog" aria-modal="true" aria-labelledby="step-found-title" hidden>
+    <div class="surprise__card" id="surprise-card">
+      <button class="surprise__close" id="surprise-close" type="button" aria-label="Close for now. Your progress is saved.">×</button>
+
+      <div class="surprise__step" data-step="found">
+        <h2 class="surprise__text" id="step-found-title" data-step-title tabindex="-1">YOU FOUND IT! ♡</h2>
+        <p class="surprise__eyebrow">secret level unlocked ✿</p>
+        <p class="surprise__headline">CONGRATULATIONS, BABIIII!</p>
+        <p>You actually found my little secret. HAHAHAHAHA. I thought this would take you forever!</p>
+        <p>But wait... there's one little condition. 👀</p>
+        <p>Before you unlock what's inside, take a screenshot of this popup and send it to me!</p>
+        <p>I need proof that you actually found it. No cheating! HAHAHAHA.</p>
+        <p class="surprise__prize">Your secret prize awaits ♡</p>
+        <button class="btn btn--primary" type="button" data-go="screenshot">I GOT YOUR SECRET!</button>
+      </div>
+
+      <div class="surprise__step" data-step="screenshot" hidden>
+        <h2 class="surprise__text" id="step-screenshot-title" data-step-title tabindex="-1">WAITTTT! 📸</h2>
+        <p><strong>Take a screenshot of this screen and send it to me first!</strong></p>
+        <p>I'll personally verify that you found the hidden surprise, then I'll give you a secret password to unlock your reward.</p>
+        <p>Don't forget to send the screenshot. HAHAHAHAHA.</p>
+
+        <div class="chat-reminder" aria-hidden="true">
+          <div class="chat-reminder__bubble chat-reminder__bubble--her">📸 <em>sends screenshot</em></div>
+          <div class="chat-reminder__bubble chat-reminder__bubble--me">HAHAHA you found it! okay here's your password… 🔑</div>
+          <p class="chat-reminder__note">send it to me in our chat ♡</p>
+        </div>
+
+        <button class="btn btn--primary" type="button" data-go="password">I sent it! What's next? ♡</button>
+      </div>
+
+      <form class="surprise__step password-form" id="password-form" data-step="password" hidden novalidate>
+        <p class="surprise__eyebrow">almost there ✿</p>
+        <h2 class="surprise__text surprise__text--small" id="step-password-title" data-step-title tabindex="-1">Got your secret password? ♡</h2>
+        <p>Enter the special code I gave you.</p>
+
+        <div class="password-field">
+          <label class="sr-only" for="secret-password">Secret password</label>
+          <input class="password-input" id="secret-password" type="password" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="secret code" aria-describedby="password-error">
+          <button class="password-toggle" id="password-toggle" type="button" aria-pressed="false" aria-label="Show password">show</button>
+        </div>
+        <p class="password-error" id="password-error" role="alert"></p>
+
+        <button class="btn btn--primary" type="submit">Unlock my surprise ♡</button>
+        <button class="surprise__back" type="button" data-go="screenshot">← wait, I haven't sent the screenshot yet</button>
+      </form>
+
+      <div class="surprise__step confession" data-step="confession" hidden>
+        <span class="confession__tape" aria-hidden="true"></span>
+        <span class="confession__deco confession__deco--1" aria-hidden="true">✿</span>
+        <span class="confession__deco confession__deco--2" aria-hidden="true">♡</span>
+        <span class="confession__deco confession__deco--3" aria-hidden="true">✦</span>
+        <span class="confession__deco confession__deco--4" aria-hidden="true">✿</span>
+
+        <h2 class="confession__title" id="step-confession-title" data-step-title tabindex="-1">A Little Confession ♡</h2>
+        <p class="confession__subtitle">something I've been meaning to tell you...</p>
+        <p class="confession__divider" aria-hidden="true">♡ ✿ ♡</p>
+
+        <div class="confession__body">
+  <p class="confession__greeting" style="--i: 0">Hi, Babiiii. ♡</p>
+
+  <p style="--i: 1">I know you probably already have an idea that I'm starting to develop feelings for you, but I don't think I've actually told you how I really feel.</p>
+
+  <p style="--i: 2">I really, really like you. Like, more than I probably know how to explain without getting shy HAHAHAHA.</p>
+
+  <p style="--i: 3">I like having you around. I like our random conversations, our calls, our little jokes, and even the simplest things we do together. I find myself looking forward to seeing you, talking to you, and hearing about how your day went.</p>
+
+  <p style="--i: 4">And honestly, I didn't expect to feel this way again, but here I am. I guess there's just something about you that makes me want to keep showing up and getting to know you more.</p>
+
+  <p style="--i: 5">I'm not saying I have everything figured out, and I don't want us to rush into anything. I just want you to know that what I'm feeling is genuine. I'm happy with what we have right now, and I want to see where things take us.</p>
+
+  <p style="--i: 6">I hope I get to make you feel as appreciated as you make me feel. And I hope we get to have a lot more little moments together.</p>
+
+  <p style="--i: 7">So yeah, I guess that's what I've been wanting to tell you. I could probably say more, but I'll save some of that for another time. HAHAHAHA.</p>
+
+  <p style="--i: 8">I'm really glad it's you, Babiiii. ♡</p>
+
+  <p class="confession__signoff" style="--i: 9">— Your Babiiii ♡</p>
+</div>
+
+        <div class="confession__actions">
+          <button class="btn btn--ghost" id="confession-close" type="button">I'll keep this ♡</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
