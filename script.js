@@ -26,7 +26,7 @@ const MESSAGES = {
     "You don't need to figure out the right answer immediately. Sometimes talking things out is already a good start.",
     "I still remember how nice it felt just sitting beside you and talking about life. I hope I can be that comfortable person for you too.",
     "Whatever you're feeling right now is okay. I'm not going to judge you for having a difficult day.",
-    "One more reminder before you go, I'm glad you can talk to me. I hope you feel safe doing that, even on the not-so-good days."
+    "One more reminder before you go, I'm glad you can talk to me. I hope you feel safe doing that, even on the not so good days."
   ],
 
   missMe: [
